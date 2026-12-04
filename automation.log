@@ -4123,3 +4123,11 @@
 [2026-12-04 09:44:14] [INFO] [BiharFloodAuto] Repository is already up to date.
 [2026-12-04 09:44:14] [INFO] [BiharFloodAuto] [-] Could not reach PC credentials server at http://192.168.3.202:8765/token.json (<urlopen error [Errno 111] Connection refused>). Using existing local files.
 [2026-12-04 09:44:14] [INFO] [BiharFloodAuto] [*] Operation is OFF. Skipping Email Fetch and SFTP copy.
+[2026-12-04 09:44:18] [INFO] [BiharFloodAuto] Successfully pushed automation.log to Git.
+[2026-12-04 09:44:18] [INFO] [BiharFloodAuto] --- Loop #2091 complete ---
+[2026-12-04 09:44:18] [INFO] [BiharFloodAuto] Sleeping for 15 minutes. Next check at 09:59:18. (Use 'Run Now' on the dashboard to skip this.)
+[2026-12-04 09:59:19] [INFO] [BiharFloodAuto] --- Loop #2092 starting ---
+[2026-12-04 09:59:19] [INFO] [BiharFloodAuto] Executing 'git pull' to check for updates...
+[2026-12-04 09:59:21] [INFO] [BiharFloodAuto] Repository is already up to date.
+[2026-12-04 09:59:21] [INFO] [BiharFloodAuto] [-] Could not reach PC credentials server at http://192.168.3.202:8765/token.json (<urlopen error [Errno 111] Connection refused>). Using existing local files.
+[2026-12-04 09:59:21] [INFO] [BiharFloodAuto] [*] Operation is OFF. Skipping Email Fetch and SFTP copy.
