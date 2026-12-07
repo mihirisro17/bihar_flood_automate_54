@@ -4275,3 +4275,11 @@
 [2026-12-07 14:36:42] [ERROR] [BiharFloodAuto] Git pull failed with status code 1.
 [2026-12-07 14:36:42] [INFO] [BiharFloodAuto] [-] Could not reach PC credentials server at http://192.168.3.202:8765/token.json (<urlopen error [Errno 111] Connection refused>). Using existing local files.
 [2026-12-07 14:36:42] [INFO] [BiharFloodAuto] [*] Operation is OFF. Skipping Email Fetch and SFTP copy.
+[2026-12-07 14:36:58] [ERROR] [BiharFloodAuto] Git push failed (Authentication required): stderr: 'fatal: Could not read from remote repository.'
+[2026-12-07 14:36:58] [INFO] [BiharFloodAuto] --- Loop #2396 complete ---
+[2026-12-07 14:36:58] [INFO] [BiharFloodAuto] Sleeping for 15 minutes. Next check at 14:51:58. (Use 'Run Now' on the dashboard to skip this.)
+[2026-12-07 14:51:58] [INFO] [BiharFloodAuto] --- Loop #2397 starting ---
+[2026-12-07 14:51:58] [INFO] [BiharFloodAuto] Executing 'git pull' to check for updates...
+[2026-12-07 14:52:18] [ERROR] [BiharFloodAuto] Git pull failed with status code 1.
+[2026-12-07 14:52:18] [INFO] [BiharFloodAuto] [-] Could not reach PC credentials server at http://192.168.3.202:8765/token.json (<urlopen error [Errno 111] Connection refused>). Using existing local files.
+[2026-12-07 14:52:18] [INFO] [BiharFloodAuto] [*] Operation is OFF. Skipping Email Fetch and SFTP copy.
